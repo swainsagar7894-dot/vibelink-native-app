@@ -1,0 +1,20 @@
+{
+  "appId": "com.vibelink.app",
+  "appName": "VibeLink",
+  "webDir": "www",
+  "server": {
+    "url": "https://graceful-kitsune-597bae.netlify.app/",
+    "cleartext": false,
+    "allowNavigation": [
+      "graceful-kitsune-597bae.netlify.app",
+      "*.firebaseapp.com",
+      "*.googleapis.com",
+      "*.cloudinary.com"
+    ]
+  },
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}
