@@ -82,6 +82,7 @@ jobs:
                           Intent intent = new Intent(Intent.ACTION_SEND);
                           intent.setType(mimeType != null ? mimeType : "video/mp4");
                           intent.putExtra(Intent.EXTRA_STREAM, uri);
+                          intent.putExtra(Intent.EXTRA_TEXT, "Watch more on VibeLink ✨ https://graceful-kitsune-597bae.netlify.app/");
                           intent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
                           Intent chooser = Intent.createChooser(intent, "Share to WhatsApp");
                           chooser.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
