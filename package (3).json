@@ -1,0 +1,15 @@
+{
+  "name": "vibelink-native",
+  "version": "1.0.0",
+  "description": "VibeLink Native Android WebView App",
+  "private": true,
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/app": "^6.0.2",
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/push-notifications": "^6.0.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}
